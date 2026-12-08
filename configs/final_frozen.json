@@ -1,0 +1,159 @@
+{
+  "protocol_version": "0.3-frozen-final",
+  "split_seed": 20261203,
+  "model_seeds": [
+    42,
+    2026,
+    2027
+  ],
+  "weight_strategies": [
+    "none",
+    "balanced",
+    "cost5",
+    "cost10"
+  ],
+  "fn_costs": [
+    1,
+    5,
+    10
+  ],
+  "sklearn_params": {
+    "decision_tree": {
+      "max_depth": 8,
+      "min_samples_leaf": 10
+    },
+    "linear_svm": {
+      "linearsvc__C": 0.01
+    },
+    "random_forest": {
+      "max_depth": 16,
+      "max_features": "sqrt",
+      "min_samples_leaf": 1
+    },
+    "adaboost": {
+      "learning_rate": 0.3,
+      "n_estimators": 200
+    }
+  },
+  "neural_params": {
+    "hidden": [
+      128,
+      64
+    ],
+    "lr": 0.001
+  },
+  "neural_training": {
+    "experiment": "mlp_normal_and_weighted_loss",
+    "split_seed": 20261203,
+    "cv_seed": 2026,
+    "cv_folds": 3,
+    "selection_seed": 42,
+    "model_seeds": [
+      42,
+      2026,
+      2027
+    ],
+    "candidates": [
+      {
+        "hidden": [
+          64,
+          32
+        ],
+        "lr": 0.001
+      },
+      {
+        "hidden": [
+          128,
+          64
+        ],
+        "lr": 0.001
+      },
+      {
+        "hidden": [
+          64,
+          32
+        ],
+        "lr": 0.0003
+      }
+    ],
+    "weight_strategies": [
+      "none",
+      "balanced",
+      "cost5",
+      "cost10"
+    ],
+    "max_epochs": 60,
+    "patience": 8,
+    "min_delta": 0.0001,
+    "early_stop_fraction": 0.15,
+    "batch_size": 4096,
+    "weight_decay": 0.0001,
+    "fn_costs": [
+      1,
+      5,
+      10
+    ],
+    "device": "cuda"
+  },
+  "bootstrap_repeats": 2000,
+  "bootstrap_seed": 20261208,
+  "selection_evidence_sha256": {
+    "parallel_review.json": "2b618ac4ceca2e7158a68c234783ac71a5dbf97735968159486d515bf20d8b40",
+    "tuning_325416/selected_params.json": "265088f15475ee84d273e71e1f266189fc3720f6e548dfbaf9bd347511e6b627",
+    "neural_325417/selected_params.json": "fa08f570e7b66ee09aaf985846007471cf86b3722379d1f1a96ee071da58a484",
+    "neural_325417/config.json": "fe02b58c501614c72c590d0a57db8570e267e4958faf8b348ca771700e1a6e78",
+    "weighted_325408_attempt1/manifest.json": "f0970fd04f6cbdcb761dfbfec0e30fa6d87d7f7d75d494f9e98e38f0410e84e7",
+    "tuning_325416/manifest.json": "30f43caddd816daebfd08a0cbc6ea9f4c34521d7d571d34847aa4ba8bb012a16",
+    "neural_325417/manifest.json": "414a5d5c09dc0bee76a1adc7af396beb8aeb2051e884106607528ae38243e841"
+  },
+  "primary_comparisons": [
+    [
+      "tuned_decision_tree_cost5",
+      "tuned_decision_tree_none"
+    ],
+    [
+      "tuned_linear_svm_cost5",
+      "tuned_linear_svm_none"
+    ],
+    [
+      "tuned_random_forest_cost5",
+      "tuned_random_forest_none"
+    ],
+    [
+      "tuned_mlp_cost5",
+      "tuned_mlp_none"
+    ],
+    [
+      "tuned_random_forest_none",
+      "tuned_decision_tree_none"
+    ],
+    [
+      "tuned_random_forest_none",
+      "tuned_linear_svm_none"
+    ],
+    [
+      "tuned_random_forest_none",
+      "tuned_mlp_none"
+    ],
+    [
+      "tuned_random_forest_none",
+      "tuned_adaboost_none"
+    ],
+    [
+      "tuned_decision_tree_none",
+      "initial_decision_tree"
+    ],
+    [
+      "tuned_linear_svm_none",
+      "initial_linear_svm"
+    ],
+    [
+      "tuned_random_forest_none",
+      "initial_random_forest"
+    ],
+    [
+      "tuned_adaboost_none",
+      "initial_adaboost"
+    ]
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "job_id": "325134",
+  "state": "FAILED",
+  "exit_code": "127:0",
+  "elapsed": "00:00:02",
+  "node": "an104",
+  "gpu_seen": "NVIDIA A100-SXM4-80GB, 81920 MiB, 550.54.15",
+  "archive_sha256_verified": true,
+  "failure": "unzip command was unavailable on the compute node",
+  "data_audit_started": false,
+  "models_started": false,
+  "follow_up_job": "325193",
+  "fix": "use Python standard-library zipfile instead of unzip"
+}

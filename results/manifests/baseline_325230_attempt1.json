@@ -1,0 +1,50 @@
+{
+  "run_id": "baseline_325230_attempt1",
+  "stage": "baseline",
+  "smoke": false,
+  "started_utc": "2026-12-07T17:05:20.655109+00:00",
+  "status": "complete",
+  "python": "3.11.5 (main, Sep 11 2023, 13:54:46) [GCC 11.2.0]",
+  "platform": "Linux-5.15.0-78-th-an-x86_64-with-glibc2.35",
+  "kaggle_notebook_version": "not_provided",
+  "config_sha256": "69f2ee16802fc057bc85bfce6faf4a327377ac1452db6bd4ef1751e5754f5a75",
+  "source_sha256": "1b00ef018e2fb093639707c8f7767f7e12c1a0059ea47f32cb1d5a93e6772746",
+  "packages": {
+    "numpy": "1.25.2",
+    "pandas": "2.0.3",
+    "scikit-learn": "1.3.0",
+    "matplotlib": "3.7.2"
+  },
+  "git_commit": null,
+  "data": {
+    "kind": "kaggle_ulb_creditcardfraud",
+    "filename": "creditcard.csv",
+    "sha256": "76274b691b16a6c49d3f159c883398e03ccd6d1ee12d9d8ee38f4b4b98551a89",
+    "dataset": "mlg-ulb/creditcardfraud",
+    "dataset_version": "not_recorded_local_archive"
+  },
+  "split_sha256": "6bc6cb945541c1d18bad8070906d829b132a08e0b2b810ac4d29dd23f94103e4",
+  "elapsed_seconds": 436.0102938283235,
+  "finished_utc": "2026-12-07T17:12:36.675947+00:00",
+  "artifacts": {
+    "decision_tree_42_predictions.csv": "01f75809280b3eb04102bde888c55294e9eb0acdf7c7f7edb8504fdef66dce4f",
+    "dummy_42_warnings.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "config.json": "b5e014758cdf3b6a15961f95798136752017ea7a0b46df96915453237f9c3db2",
+    "pr_curve.png": "cd751c6ce834c14c346f022f90c9f6a2c67289cbc4cd1493c7f4eaf3fd66956c",
+    "metrics.csv": "3769a61751ca7174f676772e3c13b26e0094f6087af224bafda28643442eead6",
+    "mlp_42_warnings.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "adaboost_42_warnings.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "costs.csv": "692c7f6ec06ee8bd8e8f2aa4c72101e7a676eb565f84d5cb9144d44b4df6c8e9",
+    "mlp_42_predictions.csv": "d21affb08af9801443bf581549e761fb84c08802b1191a08a1379a2eaf5db194",
+    "decision_tree_42_warnings.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "adaboost_42_predictions.csv": "2a8843459a5f7502db314a873c0c84eb52fa93c9dbb03da538e084aafac3d899",
+    "audit.json": "d4667c8199fde7abef094df4bfa4eaeeb9fe4b07b4ab8f47078a8316f9d08db6",
+    "splits.csv": "6bc6cb945541c1d18bad8070906d829b132a08e0b2b810ac4d29dd23f94103e4",
+    "random_forest_42_warnings.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "dummy_42_predictions.csv": "38f6d6f6af3ba39837cbb6001151900798aa45d2f855407654b9e4d8034fb19a",
+    "linear_svm_42_predictions.csv": "14d53f7bd92733e09780a99782b2f6bd4f8387ba159f78dd3f22b568c524cd79",
+    "constant_cost_baselines.json": "d55aca9213dfd4857ff9f71100dc676c43d75e6e4f79541449d7e598279c2846",
+    "random_forest_42_predictions.csv": "1589ececaa94481dbe959322fe7a2960e491e180ec666336239a31d630fcbd42",
+    "linear_svm_42_warnings.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  }
+}

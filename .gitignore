@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+.env
+*kaggle.json
+*token*
+data/*.csv
+data/*.zip
+results/runs/
+*.pkl
+*.joblib
+*.pt
+*.pth
+jobs/*.out
+jobs/*.err

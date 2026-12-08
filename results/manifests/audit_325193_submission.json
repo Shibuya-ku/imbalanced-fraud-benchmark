@@ -1,0 +1,15 @@
+{
+  "record_type": "slurm_submission",
+  "job_id": "325193",
+  "submitted_date": "2026-12-07",
+  "state_at_last_check": "PENDING",
+  "reason_at_last_check": "Priority",
+  "partition": "a100x",
+  "requested_gpu": "a100:1",
+  "requested_cpus": 8,
+  "time_limit": "00:20:00",
+  "stage": "audit",
+  "fix_from_previous_job": "Python zipfile extraction",
+  "data_reuploaded": false,
+  "results_available": false
+}

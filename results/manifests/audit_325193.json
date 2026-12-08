@@ -1,0 +1,34 @@
+{
+  "run_id": "audit_325193",
+  "stage": "audit",
+  "smoke": false,
+  "started_utc": "2026-12-07T17:05:08.370038+00:00",
+  "status": "complete",
+  "python": "3.11.5 (main, Sep 11 2023, 13:54:46) [GCC 11.2.0]",
+  "platform": "Linux-5.15.0-78-th-an-x86_64-with-glibc2.35",
+  "kaggle_notebook_version": "not_provided",
+  "config_sha256": "69f2ee16802fc057bc85bfce6faf4a327377ac1452db6bd4ef1751e5754f5a75",
+  "source_sha256": "1b00ef018e2fb093639707c8f7767f7e12c1a0059ea47f32cb1d5a93e6772746",
+  "packages": {
+    "numpy": "1.25.2",
+    "pandas": "2.0.3",
+    "scikit-learn": "1.3.0",
+    "matplotlib": "3.7.2"
+  },
+  "git_commit": null,
+  "data": {
+    "kind": "kaggle_ulb_creditcardfraud",
+    "filename": "creditcard.csv",
+    "sha256": "76274b691b16a6c49d3f159c883398e03ccd6d1ee12d9d8ee38f4b4b98551a89",
+    "dataset": "mlg-ulb/creditcardfraud",
+    "dataset_version": "not_recorded_local_archive"
+  },
+  "split_sha256": "6bc6cb945541c1d18bad8070906d829b132a08e0b2b810ac4d29dd23f94103e4",
+  "elapsed_seconds": 3.8878987915813923,
+  "finished_utc": "2026-12-07T17:05:12.285393+00:00",
+  "artifacts": {
+    "config.json": "b5e014758cdf3b6a15961f95798136752017ea7a0b46df96915453237f9c3db2",
+    "audit.json": "d4667c8199fde7abef094df4bfa4eaeeb9fe4b07b4ab8f47078a8316f9d08db6",
+    "splits.csv": "6bc6cb945541c1d18bad8070906d829b132a08e0b2b810ac4d29dd23f94103e4"
+  }
+}

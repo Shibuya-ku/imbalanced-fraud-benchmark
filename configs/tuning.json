@@ -1,0 +1,26 @@
+{
+  "experiment": "training_only_hyperparameter_search",
+  "split_seed": 20261203,
+  "cv_seed": 2026,
+  "model_seed": 42,
+  "cv_folds": 3,
+  "selection_metric": "average_precision",
+  "searches": {
+    "decision_tree": {
+      "max_depth": [4, 6, 8, 12],
+      "min_samples_leaf": [2, 5, 10]
+    },
+    "linear_svm": {
+      "linearsvc__C": [0.001, 0.003, 0.01, 0.03, 0.1, 0.3, 1.0, 3.0, 10.0, 30.0, 100.0, 300.0]
+    },
+    "random_forest": {
+      "max_depth": [8, 16, null],
+      "min_samples_leaf": [1, 2],
+      "max_features": ["sqrt", 0.5]
+    },
+    "adaboost": {
+      "n_estimators": [50, 100, 200],
+      "learning_rate": [0.03, 0.1, 0.3, 1.0]
+    }
+  }
+}

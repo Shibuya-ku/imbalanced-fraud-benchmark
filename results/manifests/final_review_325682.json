@@ -1,0 +1,15 @@
+{
+  "final_325682": {
+    "status": "verified",
+    "artifacts": 296
+  },
+  "final_325682_statistics": {
+    "status": "verified",
+    "artifacts": 3
+  },
+  "warnings": [],
+  "metrics_rows": 264,
+  "completed_model_seed_fits": 66,
+  "test_rows": 56746,
+  "test_positives": 95
+}

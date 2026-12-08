@@ -1,0 +1,20 @@
+{
+  "record_type": "slurm_submission",
+  "job_id": "325682",
+  "submitted_date": "2026-12-08",
+  "partition": "a100x",
+  "gpu": "a100:1",
+  "cpus": 8,
+  "time_limit": "06:00:00",
+  "stage": "frozen_final_test_and_bootstrap",
+  "configuration_sha256": "ae104070e6e1021a90cf648a44ad08a3228be4324cfe39873747e1d800be38ed",
+  "required_prior_jobs": ["325408", "325416", "325417"],
+  "prior_artifact_verification": "all passed",
+  "model_strategy_cases": 22,
+  "seeds": [42, 2026, 2027],
+  "expected_metric_rows": 264,
+  "bootstrap_repeats": 2000,
+  "primary_comparisons": 12,
+  "test_used_for_model_or_threshold_selection": false,
+  "test_results_available": false
+}

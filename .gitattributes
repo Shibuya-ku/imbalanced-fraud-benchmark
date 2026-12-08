@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.png binary
+*.zip binary
+*.docx binary
+results/evidence/** -text
+results/tables/*.csv -text
+configs/final_frozen.json -text

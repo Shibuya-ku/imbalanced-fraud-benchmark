@@ -1,0 +1,22 @@
+{
+  "record_type": "slurm_submission",
+  "job_id": "325408",
+  "submitted_date": "2026-12-08",
+  "experiment": "class_weight_oof",
+  "partition": "a100x",
+  "gpu": "a100:1",
+  "cpus": 8,
+  "time_limit": "04:00:00",
+  "models": ["decision_tree", "linear_svm", "random_forest"],
+  "weight_strategies": ["none", "balanced", "cost5", "cost10"],
+  "model_seeds": [42, 2026, 2027],
+  "model_seed_combinations": 36,
+  "cv_folds": 3,
+  "evaluation_partition": "train_oof",
+  "base_source_sha256": "1b00ef018e2fb093639707c8f7767f7e12c1a0059ea47f32cb1d5a93e6772746",
+  "driver_sha256": "376211b3eb13f3b7ada8dd89aeae9a640e42ff044087bac42b6cc6cc1ef505df",
+  "config_sha256": "32f728abf7f54dba6f778b02d3bca32daae546f54c2b9320a22a0cf90441009b",
+  "sbatch_sha256": "c6416b93ebb796a0634a1cb5a3fc5a33062314ae24f55a2c42c7759d0766a4a4",
+  "max_application_attempts": 3,
+  "test_predictions_used": false
+}

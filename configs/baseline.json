@@ -1,0 +1,9 @@
+{
+  "protocol_version": "0.1-stage-ab",
+  "split_seed": 20261203,
+  "cv_seed": 2026,
+  "model_seeds": [42],
+  "cv_folds": 3,
+  "models": ["dummy", "decision_tree", "linear_svm", "mlp", "random_forest", "adaboost"],
+  "fn_costs": [1, 5, 10]
+}

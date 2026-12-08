@@ -1,0 +1,14 @@
+{
+  "protocol_version": "0.2-weighted-oof",
+  "split_seed": 20261203,
+  "cv_seed": 2026,
+  "model_seeds": [42, 2026, 2027],
+  "cv_folds": 3,
+  "models": ["decision_tree", "decision_tree_balanced", "decision_tree_cost5", "decision_tree_cost10", "linear_svm", "linear_svm_balanced", "linear_svm_cost5", "linear_svm_cost10", "random_forest", "random_forest_balanced", "random_forest_cost5", "random_forest_cost10"],
+  "class_weight_variants": {
+    "balanced": "balanced",
+    "cost5": {"0": 1, "1": 5},
+    "cost10": {"0": 1, "1": 10}
+  },
+  "fn_costs": [1, 5, 10]
+}

@@ -9,10 +9,6 @@
 
 ## 运行
 
-Kaggle导入 `notebooks/01_kaggle_baseline.ipynb`，添加上述数据集。先运行 `STAGE="audit"` 检查数据，再改为 `"baseline"` 运行基线。
-
-本地运行：
-
 ```bash
 python -m pip install -r requirements.txt
 python src/benchmark.py --data /path/to/creditcard.csv --stage audit --output results/runs/audit_001
